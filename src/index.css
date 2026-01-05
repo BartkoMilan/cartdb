@@ -1,0 +1,41 @@
+@import url('https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap');
+
+:root{
+  --bg-0:#0b1020;
+  --bg-1:#0f1a3a;
+  --card:rgba(255,255,255,.06);
+  --card-2:rgba(255,255,255,.08);
+  --stroke:rgba(255,255,255,.10);
+  --text:#eef2ff;
+  --muted:rgba(238,242,255,.72);
+  --accent:#7c3aed;
+  --accent-2:#22d3ee;
+  --good:#34d399;
+  --bad:#fb7185;
+
+  font-family: Manrope, system-ui, -apple-system, Segoe UI, sans-serif;
+  line-height:1.5;
+  font-weight:400;
+  color:var(--text);
+  background:
+    radial-gradient(1000px 600px at 15% -10%, rgba(124,58,237,.35), transparent 55%),
+    radial-gradient(900px 600px at 85% 10%, rgba(34,211,238,.22), transparent 55%),
+    radial-gradient(900px 700px at 50% 110%, rgba(52,211,153,.18), transparent 60%),
+    linear-gradient(180deg, var(--bg-0), var(--bg-1));
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+*{ box-sizing:border-box; }
+body{ margin:0; min-height:100vh; }
+
+a{ color:inherit; }
+h1,h2,h3{ margin:0; font-weight:700; letter-spacing:-.02em; }
+p{ margin:0; }
+
+button,input,textarea,select{ font-family:inherit; }
+
+::selection{
+  background:rgba(124,58,237,.35);
+}
